@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Painel de Missões - RPG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="document.body.classList.add('fade-in')">
+  <div class="container">
+    <h1 class="title">🏰 Painel de Missões</h1>
+
+    <div class="mission card slide-in">
+      <h2>Missão Atual</h2>
+      <p>Livro da Autoescola – Páginas Lidas: <span id="pages-read">0</span> / 156</p>
+      <button onclick="updateProgress('pages-read', 22)" class="btn">+22 Páginas</button>
+    </div>
+
+    <div class="mission card slide-in">
+      <h2 id="main-mission-title">Missão Atual</h2>
+      <p id="main-mission-description">
+        Curso OrigamID – Aulas Concluídas: <span id="main-progress">0</span> / 164
+      </p>
+      <button onclick="updateMainProgress(1)" class="btn">+1 Aula</button>
+    </div>
+    
+
+    <div class="mission card slide-in delay-1">
+      <h2>Curso Online</h2>
+      <p>Módulos Concluídos: <span id="modules-completed">0</span> / 9</p>
+      <button onclick="updateProgress('modules-completed', 1)" class="btn">+1 Módulo</button>
+    </div>
+
+    <div class="level card slide-in delay-2">
+      <h2>Nível</h2>
+      <p><span id="level-count">1</span></p>
+    </div>
+
+    <div class="avatar">
+      <img id="avatarImagem" src="assets/nivel1.png" alt="Avatar atual" />
+      <p id="nomeNivel">Aventureiro Iniciante</p>
+    </div>
+    
+
+    <div class="progress-bar card slide-in delay-3">
+      <label for="xp-progress">XP</label>
+      <div class="bar-wrapper">
+        <progress id="xp-progress" value="0" max="0"></progress>
+        <div class="bar-glow"></div>
+      </div>
+      <p>XP: <span id="xp-count">0</span></p>
+    </div>
+
+    <button onclick="resetProgress()" class="btn reset slide-in delay-4">🗡️ Resetar Progresso</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
